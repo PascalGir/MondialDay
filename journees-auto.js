@@ -1,16 +1,16 @@
 /* Fichier écrit par la mise à jour automatique (outils/mise-a-jour.js). Ne pas modifier à la main. */
 window.JOURNEES_AUTO = {
   "source": "Wikipédia — « Journée internationale »",
-  "derniereRecuperation": "2026-11-17",
+  "derniereRecuperation": "2026-12-02",
   "derniereTentative": {
-    "date": "2026-11-17",
+    "date": "2026-12-02",
     "statut": "réussie",
     "message": ""
   },
   "statistiques": {
     "luesDansLaSource": 211,
     "dejaPresentes": 148,
-    "ajoutees": 63,
+    "ajoutees": 0,
     "modifiees": 0,
     "retirees": 0,
     "totalAjouts": 63,
